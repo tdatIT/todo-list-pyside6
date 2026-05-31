@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Build / distribution
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+
+# PyInstaller outputs
+*.spec
+
+# IDEs / OS
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Logs / caches
+*.log
+*.sqlite3
+.pytest_cache/
